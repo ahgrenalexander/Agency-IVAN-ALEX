@@ -48,30 +48,31 @@
   --radius-4xl: calc(var(--radius) * 2.6);
 }
 
+/* Stripe-inspired: crisp white, deep navy text, saturated blue primary */
 :root {
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
+  --background: oklch(0.995 0.002 264);
+  --foreground: oklch(0.22 0.04 264);
   --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
+  --card-foreground: oklch(0.22 0.04 264);
   --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.205 0 0);
-  --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.97 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
-  --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.556 0 0);
-  --accent: oklch(0.97 0 0);
-  --accent-foreground: oklch(0.205 0 0);
+  --popover-foreground: oklch(0.22 0.04 264);
+  --primary: oklch(0.45 0.19 264);
+  --primary-foreground: oklch(0.99 0.01 264);
+  --secondary: oklch(0.96 0.01 264);
+  --secondary-foreground: oklch(0.22 0.04 264);
+  --muted: oklch(0.96 0.01 264);
+  --muted-foreground: oklch(0.45 0.03 264);
+  --accent: oklch(0.94 0.02 264);
+  --accent-foreground: oklch(0.22 0.04 264);
   --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.922 0 0);
-  --input: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);
-  --chart-1: oklch(0.87 0 0);
-  --chart-2: oklch(0.556 0 0);
-  --chart-3: oklch(0.439 0 0);
-  --chart-4: oklch(0.371 0 0);
-  --chart-5: oklch(0.269 0 0);
+  --border: oklch(0.91 0.01 264);
+  --input: oklch(0.91 0.01 264);
+  --ring: oklch(0.55 0.15 264);
+  --chart-1: oklch(0.55 0.19 264);
+  --chart-2: oklch(0.62 0.14 200);
+  --chart-3: oklch(0.55 0.2 330);
+  --chart-4: oklch(0.65 0.12 150);
+  --chart-5: oklch(0.45 0.03 264);
   --radius: 0.625rem;
   --sidebar: oklch(0.985 0 0);
   --sidebar-foreground: oklch(0.145 0 0);
@@ -84,29 +85,29 @@
 }
 
 .dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.205 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.205 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.922 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
+  --background: oklch(0.14 0.04 264);
+  --foreground: oklch(0.97 0.01 264);
+  --card: oklch(0.18 0.05 264);
+  --card-foreground: oklch(0.97 0.01 264);
+  --popover: oklch(0.18 0.05 264);
+  --popover-foreground: oklch(0.97 0.01 264);
+  --primary: oklch(0.72 0.16 264);
+  --primary-foreground: oklch(0.14 0.04 264);
+  --secondary: oklch(0.24 0.04 264);
+  --secondary-foreground: oklch(0.97 0.01 264);
+  --muted: oklch(0.24 0.04 264);
+  --muted-foreground: oklch(0.72 0.03 264);
+  --accent: oklch(0.24 0.04 264);
+  --accent-foreground: oklch(0.97 0.01 264);
   --destructive: oklch(0.704 0.191 22.216);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.556 0 0);
-  --chart-1: oklch(0.87 0 0);
-  --chart-2: oklch(0.556 0 0);
-  --chart-3: oklch(0.439 0 0);
-  --chart-4: oklch(0.371 0 0);
-  --chart-5: oklch(0.269 0 0);
+  --border: oklch(1 0 0 / 12%);
+  --input: oklch(1 0 0 / 14%);
+  --ring: oklch(0.6 0.14 264);
+  --chart-1: oklch(0.72 0.16 264);
+  --chart-2: oklch(0.65 0.12 200);
+  --chart-3: oklch(0.7 0.15 330);
+  --chart-4: oklch(0.75 0.12 150);
+  --chart-5: oklch(0.5 0.03 264);
   --sidebar: oklch(0.205 0 0);
   --sidebar-foreground: oklch(0.985 0 0);
   --sidebar-primary: oklch(0.488 0.243 264.376);
@@ -115,6 +116,34 @@
   --sidebar-accent-foreground: oklch(0.985 0 0);
   --sidebar-border: oklch(1 0 0 / 10%);
   --sidebar-ring: oklch(0.556 0 0);
+}
+
+.mesh-hero {
+  position: relative;
+  background-color: var(--background);
+  background-image:
+    radial-gradient(
+      ellipse 120% 80% at 100% -20%,
+      oklch(0.72 0.18 300 / 0.22),
+      transparent 55%
+    ),
+    radial-gradient(
+      ellipse 90% 70% at 0% 0%,
+      oklch(0.7 0.16 240 / 0.2),
+      transparent 50%
+    ),
+    radial-gradient(
+      ellipse 60% 50% at 70% 40%,
+      oklch(0.85 0.12 200 / 0.12),
+      transparent 45%
+    );
+}
+
+.grid-floor {
+  background-image:
+    linear-gradient(oklch(1 0 0 / 6%) 1px, transparent 1px),
+    linear-gradient(90deg, oklch(1 0 0 / 6%) 1px, transparent 1px);
+  background-size: 48px 48px;
 }
 
 @layer base {
@@ -126,5 +155,11 @@
   }
   html {
     @apply font-sans;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-heading), ui-sans-serif, system-ui, sans-serif;
   }
 }
